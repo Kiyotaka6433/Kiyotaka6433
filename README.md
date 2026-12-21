@@ -10,9 +10,9 @@
 / <a href="https://pypi.org/project/backedby/">pypi</a> /
 </samp>
 
-<br>
-
 </div>
+
+<br>
 
 I build tools for slow databases, wasteful caches and answers nobody can check. I test them on real
 applications and real traffic, and I publish the results, including the cases where they don't help.
