@@ -1,0 +1,72 @@
+<div align="center">
+
+# Aryan Mori
+
+**Java backend developer** · Computer science undergraduate, class of 2028
+
+<samp>
+/ <a href="https://aryanmori.hashnode.dev">blog</a>
+/ <a href="https://central.sonatype.com/artifact/io.github.kiyotaka6433/fetchwise-spring-boot-starter">maven central</a>
+/ <a href="https://pypi.org/project/backedby/">pypi</a> /
+</samp>
+
+</div>
+
+I build tools for slow databases, wasteful caches and answers nobody can check. I test them on real
+applications and real traffic, and I publish the results, including the cases where they don't help.
+
+### Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/Kiyotaka6433/fetchwise">fetchwise</a></h4>
+      <b>Finds the hidden database queries that slow down Java web apps.</b>
+      <br><br>
+      Add it to a Spring Boot application and it lists the pages that ask the database the same thing over
+      and over, with the fix for each one. It can also apply the fix itself: 75% fewer queries on one app.
+      <br><br>
+      <code>Java</code> <code>Spring Boot</code> <code>Hibernate</code> <code>PostgreSQL</code>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/Kiyotaka6433/veloc">VeloCache</a></h4>
+      <b>Gets more out of a cache by storing less in it.</b>
+      <br><br>
+      A web cache that decides what is worth keeping. On real Wikipedia image traffic it served 1.8 times
+      as many requests from memory as Redis's usual setting, with 80% fewer writes.
+      <br><br>
+      <code>Java</code> <code>Spring Boot</code> <code>Redis</code> <code>LightGBM</code>
+      · <a href="https://kiyotaka6433.github.io/veloc/demo/">try it in your browser</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/Kiyotaka6433/michael">Michael</a></h4>
+      <b>A research assistant that has to show its evidence.</b>
+      <br><br>
+      Ask a question and every sentence of the answer comes with an exact quote from a source. A second
+      model checks each one and removes what the quote doesn't support. Runs offline on a laptop.
+      <br><br>
+      <code>Python</code> <code>FastAPI</code> <code>Next.js</code> <code>Ollama</code>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/Kiyotaka6433/michael/tree/main/backedby">backedby</a></h4>
+      <b>Checks whether your sources really say what you wrote.</b>
+      <br><br>
+      The checker from Michael as a command of its own. Point it at a text and a folder of files, and it
+      marks each sentence as backed or not, with the quote.
+      <br><br>
+      <code>pip install backedby</code>
+    </td>
+  </tr>
+</table>
+
+### Writing and open source
+
+- [The N+1 fix that loads your whole table](https://aryanmori.hashnode.dev/the-n-1-fix-that-loads-your-whole-table-until-hibernate-7-4): the usual advice for a slow list page can read every row, until Hibernate 7.4
+- [When caching less gives more hits](https://github.com/Kiyotaka6433/veloc/blob/main/docs/when-caching-less-gives-more-hits.md): why storing everything fills a cache with things nobody asks for again
+- [Spring PetClinic, pull request 2772](https://github.com/spring-projects/spring-petclinic/pull/2772) (open): the new-pet form runs 2 database queries instead of 9
+
+### Tools I use
+
+<a href="https://github.com/Kiyotaka6433?tab=repositories"><img src="https://skillicons.dev/icons?i=java,spring,hibernate,postgres,redis,gradle,docker,githubactions,python,fastapi,nextjs" alt="Java, Spring, Hibernate, PostgreSQL, Redis, Gradle, Docker, GitHub Actions, Python, FastAPI, Next.js" height="40"></a>
