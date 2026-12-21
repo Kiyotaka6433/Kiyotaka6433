@@ -10,6 +10,8 @@
 / <a href="https://pypi.org/project/backedby/">pypi</a> /
 </samp>
 
+<br>
+
 </div>
 
 I build tools for slow databases, wasteful caches and answers nobody can check. I test them on real
@@ -23,6 +25,8 @@ applications and real traffic, and I publish the results, including the cases wh
       <h4><a href="https://github.com/Kiyotaka6433/fetchwise">fetchwise</a></h4>
       <b>Finds the hidden database queries that slow down Java web apps.</b>
       <br><br>
+      <a href="https://github.com/Kiyotaka6433/fetchwise"><img src="demo/fetchwise-demo.gif" alt="fetchwise reporting a repeated query while Spring PetClinic is used" width="100%"></a>
+      <br><br>
       Add it to a Spring Boot application and it lists the pages that ask the database the same thing over
       and over, with the fix for each one. It can also apply the fix itself: 75% fewer queries on one app.
       <br><br>
@@ -32,8 +36,10 @@ applications and real traffic, and I publish the results, including the cases wh
       <h4><a href="https://github.com/Kiyotaka6433/veloc">VeloCache</a></h4>
       <b>Gets more out of a cache by storing less in it.</b>
       <br><br>
+      <a href="https://github.com/Kiyotaka6433/veloc"><img src="demo/veloc-demo.gif" alt="Two caches answering the same requests, one of them choosing what to store" width="100%"></a>
+      <br><br>
       A web cache that decides what is worth keeping. On real Wikipedia image traffic it served 1.8 times
-      as many requests from memory as Redis's usual setting, with 80% fewer writes.
+      as many requests from memory as Redis with LRU eviction, with 80% fewer writes.
       <br><br>
       <code>Java</code> <code>Spring Boot</code> <code>Redis</code> <code>LightGBM</code>
       · <a href="https://kiyotaka6433.github.io/veloc/demo/">try it in your browser</a>
@@ -44,6 +50,8 @@ applications and real traffic, and I publish the results, including the cases wh
       <h4><a href="https://github.com/Kiyotaka6433/michael">Michael</a></h4>
       <b>A research assistant that has to show its evidence.</b>
       <br><br>
+      <a href="https://github.com/Kiyotaka6433/michael"><img src="demo/michael-demo.gif" alt="Searching notes, then claims with their quotes and scores" width="100%"></a>
+      <br><br>
       Ask a question and every sentence of the answer comes with an exact quote from a source. A second
       model checks each one and removes what the quote doesn't support. Runs offline on a laptop.
       <br><br>
@@ -52,6 +60,8 @@ applications and real traffic, and I publish the results, including the cases wh
     <td width="50%" valign="top">
       <h4><a href="https://github.com/Kiyotaka6433/michael/tree/main/backedby">backedby</a></h4>
       <b>Checks whether your sources really say what you wrote.</b>
+      <br><br>
+      <a href="https://github.com/Kiyotaka6433/michael/tree/main/backedby"><img src="demo/backedby-demo.gif" alt="backedby finding four sentences the notes do not back" width="100%"></a>
       <br><br>
       The checker from Michael as a command of its own. Point it at a text and a folder of files, and it
       marks each sentence as backed or not, with the quote.
