@@ -47,10 +47,10 @@ applications and real traffic, and I publish the results, including the cases wh
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/Kiyotaka6433/michael">Michael</a></h4>
+      <h4><a href="https://github.com/Kiyotaka6433/backedby">Michael</a></h4>
       <b>A research assistant that has to show its evidence.</b>
       <br><br>
-      <a href="https://github.com/Kiyotaka6433/michael"><img src="demo/michael-demo.gif" alt="Searching notes, then claims with their quotes and scores" width="100%"></a>
+      <a href="https://github.com/Kiyotaka6433/backedby"><img src="demo/michael-demo.gif" alt="Searching notes, then claims with their quotes and scores" width="100%"></a>
       <br><br>
       Ask a question and every sentence of the answer comes with an exact quote from a source. A second
       model checks each one and removes what the quote doesn't support. Runs offline on a laptop.
@@ -58,10 +58,10 @@ applications and real traffic, and I publish the results, including the cases wh
       <code>Python</code> <code>FastAPI</code> <code>Next.js</code> <code>Ollama</code>
     </td>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/Kiyotaka6433/michael/tree/main/backedby">backedby</a></h4>
+      <h4><a href="https://github.com/Kiyotaka6433/backedby/tree/main/backedby">backedby</a></h4>
       <b>Checks whether your sources really say what you wrote.</b>
       <br><br>
-      <a href="https://github.com/Kiyotaka6433/michael/tree/main/backedby"><img src="demo/backedby-demo.gif" alt="backedby finding four sentences the notes do not back" width="100%"></a>
+      <a href="https://github.com/Kiyotaka6433/backedby/tree/main/backedby"><img src="demo/backedby-demo.gif" alt="backedby finding four sentences the notes do not back" width="100%"></a>
       <br><br>
       The checker from Michael as a command of its own. Point it at a text and a folder of files, and it
       marks each sentence as backed or not, with the quote.
