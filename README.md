@@ -69,6 +69,23 @@ applications and real traffic, and I publish the results, including the cases wh
       <code>pip install backedby</code>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="middle">
+      <a href="https://github.com/Kiyotaka6433/dsa-lodestar"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kiyotaka6433/dsa-lodestar/main/.github/media/hero-dark.webp"><img src="https://raw.githubusercontent.com/Kiyotaka6433/dsa-lodestar/main/.github/media/hero-light.webp" alt="A Voronoi diagram, a red-black tree and a maze search running step by step" width="100%"></picture></a>
+    </td>
+    <td width="50%" valign="middle">
+      <h4><a href="https://github.com/Kiyotaka6433/dsa-lodestar">Lodestar</a></h4>
+      <b>Shows why an algorithm works, one step at a time.</b>
+      <br><br>
+      335 algorithms run on your own input beside their C++ code. The VS Code extension opens LeetCode
+      problems and finds a small input that breaks your solution.
+      <br><br>
+      <code>JavaScript</code> <code>C++</code> <code>VS Code</code>
+      <br><br>
+      <a href="https://dsa-lodestar.aryanmori.workers.dev">try it in your browser</a>
+      · <a href="https://marketplace.visualstudio.com/items?itemName=aryanmori.dsa-lodestar">get the extension</a>
+    </td>
+  </tr>
 </table>
 
 ### Writing and open source
