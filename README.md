@@ -74,8 +74,8 @@ applications and real traffic, and I publish the results, including the cases wh
       <h4><a href="https://github.com/Kiyotaka6433/dsa-lodestar">Lodestar</a></h4>
       <b>Shows why an algorithm works, one step at a time.</b>
       <br><br>
-      <a href="https://github.com/Kiyotaka6433/dsa-lodestar"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kiyotaka6433/dsa-lodestar/main/.github/media/hero-dark.webp"><img src="https://raw.githubusercontent.com/Kiyotaka6433/dsa-lodestar/main/.github/media/hero-light.webp" alt="A Voronoi diagram, a red-black tree and a maze search running step by step" width="100%"></picture></a>
-      <br><br>
+      <div align="center"><a href="https://github.com/Kiyotaka6433/dsa-lodestar"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kiyotaka6433/dsa-lodestar/main/.github/media/hero-dark.webp"><img src="https://raw.githubusercontent.com/Kiyotaka6433/dsa-lodestar/main/.github/media/hero-light.webp" alt="A Voronoi diagram, a red-black tree and a maze search running step by step" width="62%"></picture></a></div>
+      <br>
       335 algorithms run on your own input beside their C++ code. The VS Code extension opens LeetCode
       problems and finds a small input that breaks your solution.
       <br><br>
