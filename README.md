@@ -28,7 +28,7 @@ applications and real traffic, and I publish the results, including the cases wh
       <a href="https://github.com/Kiyotaka6433/fetchwise"><img src="demo/fetchwise-demo.gif" alt="fetchwise reporting a repeated query while Spring PetClinic is used" width="100%"></a>
       <br><br>
       Add it to a Spring Boot application and it lists the pages that ask the database the same thing over
-      and over, with the fix for each one. It can also apply the fix itself: 75% fewer queries on one app.
+      and over, with the fix for each one. It can also apply the fix itself: 78% fewer queries on one app.
       <br><br>
       <code>Java</code> <code>Spring Boot</code> <code>Hibernate</code> <code>PostgreSQL</code>
     </td>
@@ -90,6 +90,8 @@ applications and real traffic, and I publish the results, including the cases wh
 
 - [The N+1 fix that loads your whole table](https://aryanmori.hashnode.dev/the-n-1-fix-that-loads-your-whole-table-until-hibernate-7-4): the usual advice for a slow list page can read every row, until Hibernate 7.4
 - [When caching less gives more hits](https://github.com/Kiyotaka6433/veloc/blob/main/docs/when-caching-less-gives-more-hits.md): why storing everything fills a cache with things nobody asks for again
+- [Redisson, pull request 7535](https://github.com/redisson/redisson/pull/7535) (merged): Spring transactions are no longer committed after an inner method has failed
+- [Redisson, pull request 7531](https://github.com/redisson/redisson/pull/7531) (merged): asynchronous caching no longer stores null when null values are turned off
 - [Spring PetClinic, pull request 2772](https://github.com/spring-projects/spring-petclinic/pull/2772) (open): the new-pet form runs 2 database queries instead of 9
 
 ### Tools I use
