@@ -5,6 +5,8 @@
 **Java backend developer** · Computer science undergraduate, class of 2028
 
 <samp>
+/ <a href="https://kiyotaka6433.github.io/">portfolio</a>
+/ <a href="https://kiyotaka6433.github.io/demos/">live demos</a>
 / <a href="https://aryanmori.hashnode.dev">blog</a>
 / <a href="https://central.sonatype.com/artifact/io.github.kiyotaka6433/fetchwise-spring-boot-starter">maven central</a>
 / <a href="https://pypi.org/project/backedby/">pypi</a> /
@@ -31,6 +33,7 @@ applications and real traffic, and I publish the results, including the cases wh
       and over, with the fix for each one. It can also apply the fix itself: 78% fewer queries on one app.
       <br><br>
       <code>Java</code> <code>Spring Boot</code> <code>Hibernate</code> <code>PostgreSQL</code>
+      · <a href="https://kiyotaka6433.github.io/demos/fetchwise/">try it in your browser</a>
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/Kiyotaka6433/veloc">VeloCache</a></h4>
@@ -42,7 +45,7 @@ applications and real traffic, and I publish the results, including the cases wh
       as many requests from memory as Redis with LRU eviction, with 80% fewer writes.
       <br><br>
       <code>Java</code> <code>Spring Boot</code> <code>Redis</code> <code>LightGBM</code>
-      · <a href="https://kiyotaka6433.github.io/veloc/demo/">try it in your browser</a>
+      · <a href="https://kiyotaka6433.github.io/demos/velocache/">try it in your browser</a>
     </td>
   </tr>
   <tr>
@@ -67,6 +70,7 @@ applications and real traffic, and I publish the results, including the cases wh
       marks each sentence as backed or not, with the quote.
       <br><br>
       <code>pip install backedby</code>
+      · <a href="https://kiyotaka6433.github.io/demos/backedby/">try it in your browser</a>
     </td>
   </tr>
   <tr>
